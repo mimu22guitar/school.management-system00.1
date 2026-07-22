@@ -1,0 +1,318 @@
+/* ==========================================================
+   KKGS Premium School ERP
+   Version : 1.0
+   Base Styles
+   Developed by Ovrela
+========================================================== */
+
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   ROOT VARIABLES
+=========================== */
+
+:root{
+
+    --primary:#2563EB;
+    --primary-dark:#1D4ED8;
+
+    --secondary:#0EA5E9;
+
+    --accent:#F59E0B;
+
+    --success:#10B981;
+
+    --danger:#EF4444;
+
+    --white:#ffffff;
+
+    --light:#F8FAFC;
+
+    --gray:#94A3B8;
+
+    --dark:#0F172A;
+
+    --border:#E2E8F0;
+
+    --shadow:0 15px 40px rgba(15,23,42,.08);
+
+    --radius:18px;
+
+    --transition:.35s ease;
+
+    --container:1280px;
+
+}
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/* ===========================
+   HTML
+=========================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--light);
+
+    color:var(--dark);
+
+    overflow-x:hidden;
+
+    line-height:1.7;
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:min(92%,var(--container));
+
+    margin:auto;
+
+}
+
+/* ===========================
+   IMAGES
+=========================== */
+
+img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* ===========================
+   LIST
+=========================== */
+
+ul{
+
+    list-style:none;
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+section{
+
+    padding:90px 0;
+
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+h1{
+
+    font-size:3.5rem;
+
+    font-weight:800;
+
+}
+
+h2{
+
+    font-size:2.5rem;
+
+    font-weight:700;
+
+}
+
+h3{
+
+    font-size:1.4rem;
+
+    font-weight:600;
+
+}
+
+p{
+
+    color:#475569;
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#EEF2FF;
+
+}
+
+/* ===========================
+   TEXT SELECTION
+=========================== */
+
+::selection{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* ===========================
+   LOADER
+=========================== */
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999999;
+    transition: opacity .5s ease;
+
+}
+
+.loader-content{
+
+    text-align:center;
+
+}
+
+.loader-logo{
+
+    width:90px;
+
+    margin:auto;
+
+    margin-bottom:15px;
+
+}
+
+.loader-bar{
+
+    width:220px;
+
+    height:8px;
+
+    background:#E2E8F0;
+
+    border-radius:100px;
+
+    overflow:hidden;
+
+    margin-top:20px;
+
+}
+
+.loader-bar span{
+
+    display:block;
+
+    width:40%;
+
+    height:100%;
+
+    background:linear-gradient(90deg,var(--primary),var(--secondary));
+
+    animation:loading 1.4s infinite;
+
+}
+
+@keyframes loading{
+
+    0%{
+
+        transform:translateX(-100%);
+
+    }
+
+    100%{
+
+        transform:translateX(320%);
+
+    }
+
+}

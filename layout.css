@@ -1,0 +1,768 @@
+/* ==========================================================
+   KKGS DIGITAL EXPERIENCE
+   Build : 006.2A
+   Hero Layout Foundation
+========================================================== */
+
+
+/* ==========================================================
+   HERO
+========================================================== */
+
+.hero{
+
+    position:relative;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    overflow:hidden;
+
+    isolation:isolate;
+
+    background:#071330;
+
+}
+
+
+/* ==========================================================
+   HERO BACKGROUND
+========================================================== */
+
+.hero-background{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:-5;
+
+}
+
+
+/* ==========================================================
+   HERO IMAGE
+========================================================== */
+
+.hero-image{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:url("../assets/images/school/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    opacity:.18;
+
+    filter:blur(2px);
+
+    transform:scale(1.06);
+
+}
+
+
+/* ==========================================================
+   HERO OVERLAY
+========================================================== */
+
+.hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+
+        180deg,
+
+        rgba(7,19,48,.72),
+
+        rgba(7,19,48,.86)
+
+    );
+
+}
+
+
+/* ==========================================================
+   AURORA
+========================================================== */
+
+.hero-aurora{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at top left,
+
+    rgba(15,76,255,.28),
+
+    transparent 45%),
+
+
+    radial-gradient(circle at bottom right,
+
+    rgba(255,213,74,.16),
+
+    transparent 42%);
+
+}
+
+
+/* ==========================================================
+   CONTAINER
+========================================================== */
+
+.hero .container{
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+
+/* ==========================================================
+   HERO CONTENT
+========================================================== */
+
+.hero-content{
+
+    width:min(900px,100%);
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+
+/* ==========================================================
+   HERO LOGO
+========================================================== */
+
+.hero-logo{
+
+    width:115px;
+
+    margin:25px auto;
+
+}
+
+
+/* ==========================================================
+   BADGE
+========================================================== */
+
+.hero-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:10px 24px;
+
+    border-radius:100px;
+
+    font-size:.82rem;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    color:#FFD54A;
+
+}
+
+
+/* ==========================================================
+   TITLE
+========================================================== */
+
+.hero-title{
+
+    margin-top:12px;
+
+    font-size:4.8rem;
+
+    line-height:1.1;
+
+    font-weight:800;
+
+    color:#FFFFFF;
+
+}
+
+
+.hero-title span{
+
+    display:block;
+
+    color:#FFD54A;
+
+}
+
+
+/* ==========================================================
+   MOTTO
+========================================================== */
+
+.hero-motto{
+
+    margin-top:28px;
+
+    font-size:2rem;
+
+    color:#FFFFFF;
+
+    font-weight:700;
+
+}
+
+
+/* ==========================================================
+   QUOTE
+========================================================== */
+
+.hero-quote{
+
+    width:min(760px,100%);
+
+    margin:18px auto;
+
+    color:#D9E6FF;
+
+    font-size:1.1rem;
+
+}
+
+
+/* ==========================================================
+   DESCRIPTION
+========================================================== */
+
+.hero-description{
+
+    width:min(780px,100%);
+
+    margin:24px auto 0;
+
+    color:#C7D6F5;
+
+    font-size:1.05rem;
+
+    line-height:1.9;
+
+}
+/* ==========================================================
+   HERO DECORATIVE SHAPES
+========================================================== */
+
+.hero-shape{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(80px);
+
+    opacity:.45;
+
+    pointer-events:none;
+
+}
+
+.shape-one{
+
+    width:320px;
+
+    height:320px;
+
+    background:#0F4CFF;
+
+    top:-120px;
+
+    left:-120px;
+
+}
+
+.shape-two{
+
+    width:260px;
+
+    height:260px;
+
+    background:#FFD54A;
+
+    right:-80px;
+
+    top:120px;
+
+}
+
+.shape-three{
+
+    width:220px;
+
+    height:220px;
+
+    background:#4F8CFF;
+
+    bottom:-80px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+
+/* ==========================================================
+   SCROLL INDICATOR
+========================================================== */
+
+.scroll-indicator{
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:30px;
+
+    transform:translateX(-50%);
+
+    width:34px;
+
+    height:58px;
+
+    border:2px solid rgba(255,255,255,.45);
+
+    border-radius:999px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    padding-top:10px;
+
+    z-index:20;
+
+}
+
+.scroll-indicator span{
+
+    width:6px;
+
+    height:12px;
+
+    border-radius:50px;
+
+    background:#FFD54A;
+
+}
+
+/* ==========================================================
+   HERO WAVE
+========================================================== */
+
+.hero-wave{
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-2px;
+
+    width:100%;
+
+    line-height:0;
+
+    z-index:5;
+
+}
+
+.hero-wave svg{
+
+    display:block;
+
+    width:100%;
+
+    height:90px;
+
+}
+
+.hero-wave path{
+
+    fill:#F8FAFC;
+
+}
+/* ==========================================================
+   QUICK ACCESS SECTION
+========================================================== */
+
+.quick-access{
+
+    padding:120px 0;
+
+    background:#F8FAFC;
+
+    position:relative;
+
+}
+/* ==========================================================
+   ABOUT KKGS
+========================================================== */
+
+.about-school{
+
+    padding:120px 0;
+
+    background:#FFFFFF;
+
+    position:relative;
+
+}
+
+.about-grid{
+
+    display:grid;
+
+
+}
+
+.about-image{
+
+    position:relative;
+
+}
+
+.about-content{
+
+    position:relative;
+
+}
+/* ==========================================================
+   ABOUT IMAGE
+========================================================== */
+
+.about-image img{
+
+    width:100%;
+
+    border-radius:28px;
+
+    display:block;
+
+    object-fit:cover;
+
+    box-shadow:0 25px 60px rgba(7,19,48,.12);
+
+}
+/* ==========================================================
+   TWO COLUMN SECTION SYSTEM
+========================================================== */
+
+.two-column{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:80px;
+
+}
+
+.two-column.reverse{
+
+    direction:rtl;
+
+}
+
+.two-column.reverse > *{
+
+    direction:ltr;
+
+}
+/* ==========================================================
+   EXPERIENCE CARD POSITION
+========================================================== */
+
+.experience-card{
+
+    position:absolute;
+
+    left:-30px;
+
+    bottom:30px;
+
+}
+/* ==========================================================
+   SECTION HEADING
+========================================================== */
+
+.section-heading{
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+    text-align:center;
+
+}
+.section-badge{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:999px;
+
+    background:#EEF4FF;
+
+    color:#0F4CFF;
+
+    font-size:.85rem;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+.section-heading h2{
+
+    margin-top:24px;
+
+    font-size:3rem;
+
+    line-height:1.2;
+
+    color:#071330;
+
+}
+
+.section-heading h2 span{
+
+    display:block;
+
+    color:#0F4CFF;
+
+}
+.section-heading p{
+
+    margin-top:22px;
+
+    font-size:1.05rem;
+
+    line-height:1.9;
+
+    color:#64748B;
+
+}
+.quick-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+/* ==========================================================
+   PRINCIPAL SECTION
+========================================================== */
+
+.principal{
+
+    padding:120px 0;
+
+    background:#F8FAFC;
+
+}
+
+.principal-grid{
+
+    display:grid;
+
+}
+
+.principal-image img{
+
+    width:100%;
+
+    border-radius:28px;
+
+    box-shadow:0 25px 60px rgba(7,19,48,.12);
+
+}
+
+.principal-content{
+
+    position:relative;
+
+}
+/* ==========================================================
+   PRINCIPAL IMAGE
+========================================================== */
+
+.principal-image{
+
+    position:relative;
+
+}
+
+.principal-image img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:28px;
+
+    object-fit:cover;
+
+    box-shadow:0 30px 70px rgba(7,19,48,.12);
+
+}
+/* ==========================================================
+   STATISTICS
+========================================================== */
+
+.statistics{
+
+    padding:120px 0;
+
+    background:#FFFFFF;
+
+}
+
+.statistics-header{
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+}
+
+.statistics-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:28px;
+
+    align-items:stretch;
+
+}
+/* ==========================================================
+   FACILITIES
+========================================================== */
+
+.facilities{
+
+    padding:120px 0;
+
+    background:#F8FAFC;
+
+}
+
+.facilities-header{
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+}
+
+.facilities-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+/* ==========================================================
+   CAMPUS SHOWCASE
+========================================================== */
+
+.campus-showcase{
+
+    position:relative;
+
+    height:520px;
+
+    overflow:hidden;
+
+}
+
+.campus-showcase img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+.campus-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        rgba(7,19,48,.35),
+        rgba(7,19,48,.65)
+    );
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.campus-overlay .section-title{
+
+    color:#fff;
+
+}
+
+.campus-overlay .section-title span{
+
+    color:#FFD54A;
+
+}

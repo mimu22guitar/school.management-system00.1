@@ -1,0 +1,745 @@
+/* ==========================================================
+   COMPONENTS
+   KKGS Premium School ERP
+==========================================================*/
+
+/* ===========================
+   HEADER
+=========================== */
+
+#header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:9999;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.82);
+
+    border-bottom:1px solid rgba(255,255,255,.25);
+
+    transition:.35s;
+
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    height:85px;
+
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.logo img{
+
+    width:58px;
+
+}
+
+.logo-text h2{
+
+    font-size:22px;
+
+    color:var(--primary);
+
+    line-height:1;
+
+}
+
+.logo-text span{
+
+    color:var(--gray);
+
+    font-size:13px;
+
+}
+
+/* ===========================
+   MENU
+=========================== */
+
+nav ul{
+
+    display:flex;
+
+    gap:34px;
+
+}
+
+nav ul li a{
+
+    position:relative;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:var(--primary);
+
+}
+
+nav ul li a.active{
+
+    color:var(--primary);
+
+}
+
+/* Underline Animation */
+
+nav ul li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:.35s;
+
+}
+
+nav ul li a:hover::after,
+
+nav ul li a.active::after{
+
+    width:100%;
+
+}
+
+/* ===========================
+   RIGHT SIDE
+=========================== */
+
+.nav-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+/* ==========================================================
+   BUTTON SYSTEM
+========================================================== */
+
+.btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border:none;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    min-width:190px;
+
+    height:58px;
+
+    padding:0 30px;
+
+    border-radius:999px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:.35s ease;
+
+    cursor:pointer;
+
+}
+
+/* ===========================
+   ICON BUTTON
+=========================== */
+
+.icon-btn{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    box-shadow:var(--shadow);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.3s;
+
+}
+
+.icon-btn:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+}
+.btn-primary{
+
+    color:#071330;
+
+    background:#FFD54A;
+
+    box-shadow:0 20px 45px rgba(255,213,74,.30);
+
+}
+.btn-outline{
+
+    color:#fff;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(16px);
+
+}
+
+/* ===========================
+   ADMISSION BUTTON
+=========================== */
+
+.admission-btn{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:14px 28px;
+
+    border-radius:100px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.admission-btn:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-3px);
+
+}
+.hero-buttons{
+
+    margin-top:45px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+.hero-stats{
+
+    margin-top:70px;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:22px;
+
+}
+.hero-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:28px;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    text-align:center;
+
+    transition:.35s ease;
+
+}
+.hero-card h3{
+
+    color:#FFD54A;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    line-height:1.1;
+
+}
+.hero-card span{
+
+    display:block;
+
+    margin-top:10px;
+
+    color:#D9E6FF;
+
+    font-size:.95rem;
+
+    letter-spacing:.5px;
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+.mobile-menu{
+
+    display:none;
+
+}
+/* ==========================================================
+   QUICK ACCESS CARD
+========================================================== */
+
+.quick-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    min-height:260px;
+
+    padding:40px 30px;
+
+    border-radius:28px;
+
+    background:#FFFFFF;
+
+    border:1px solid #E5ECFF;
+
+    text-decoration:none;
+
+    transition:.35s ease;
+
+    box-shadow:0 15px 40px rgba(15,76,255,.05);
+
+}
+.quick-card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:#0F4CFF;
+
+    box-shadow:
+
+    0 30px 60px rgba(15,76,255,.12);
+
+}
+.quick-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        rgba(15,76,255,.04),
+
+        rgba(255,213,74,.05)
+
+    );
+
+    opacity:0;
+
+    transition:.35s;
+
+}
+.quick-card:hover::before{
+
+    opacity:1;
+
+}
+.quick-icon{
+
+    width:82px;
+
+    height:82px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:24px;
+
+    background:#EEF4FF;
+
+    font-size:2rem;
+
+    margin-bottom:26px;
+
+    transition:.35s;
+
+}
+.quick-icon img{
+
+    width:42px;
+
+    height:42px;
+
+    object-fit:contain;
+
+}
+.quick-card:hover .quick-icon{
+
+    background:#0F4CFF;
+
+    color:#fff;
+
+    transform:rotate(-6deg) scale(1.08);
+
+}
+.quick-card h3{
+
+    font-size:1.45rem;
+
+    color:#071330;
+
+    margin-bottom:12px;
+
+}
+.quick-card p{
+
+    color:#64748B;
+
+    line-height:1.7;
+
+}
+/* ==========================================================
+   ABOUT COMPONENTS
+========================================================== */
+
+.about-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:10px 22px;
+
+    border-radius:999px;
+
+    background:#EEF4FF;
+
+    color:#0F4CFF;
+
+    font-size:.85rem;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+
+.about-content{
+
+    position:relative;
+
+}
+.experience-card{
+
+    width:220px;
+
+    padding:26px;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.88);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:0 25px 60px rgba(7,19,48,.15);
+
+}
+.experience-card h3{
+
+    font-size:2.6rem;
+
+    color:#0F4CFF;
+
+    margin-bottom:10px;
+
+}
+.experience-card p{
+
+    color:#64748B;
+
+    line-height:1.7;
+
+}
+/* ==========================================================
+   ABOUT BUTTON
+========================================================== */
+
+.about-btn{
+
+    margin-top:40px;
+
+}
+/* ==========================================================
+   ABOUT HIGHLIGHTS
+========================================================== */
+
+.about-highlights{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-top:35px;
+
+}
+
+.highlight-item{
+
+    padding:18px 22px;
+
+    background:#F8FAFC;
+
+    border:1px solid #E5ECFF;
+
+    border-radius:18px;
+
+    transition:.3s ease;
+
+}
+
+.highlight-item:hover{
+
+    border-color:#0F4CFF;
+
+    transform:translateY(-4px);
+
+}
+
+.highlight-item strong{
+
+    display:block;
+
+    color:#071330;
+
+    margin-bottom:6px;
+
+    font-size:.95rem;
+
+}
+
+.highlight-item span{
+
+    color:#64748B;
+
+    font-size:.95rem;
+
+}
+/* ==========================================================
+   SECTION SYSTEM
+========================================================== */
+
+.section-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:10px 22px;
+
+    border-radius:999px;
+
+    background:#EEF4FF;
+
+    color:#0F4CFF;
+
+    font-size:.85rem;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+
+}
+
+.section-title{
+
+    margin-top:22px;
+
+    font-size:3rem;
+
+    line-height:1.2;
+
+    color:#071330;
+
+    font-weight:800;
+
+}
+
+.section-title span{
+
+    color:#0F4CFF;
+
+}
+
+.section-description{
+
+    margin-top:26px;
+
+    color:#64748B;
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+    max-width:650px;
+
+}
+/* ==========================================================
+   PRINCIPAL BUTTON
+========================================================== */
+
+.principal .btn{
+
+    margin-top:40px;
+
+}
+}
+/* ==========================================================
+   PRINCIPAL CONTENT
+========================================================== */
+
+.principal-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+/* ==========================================================
+   PRINCIPAL SIGNATURE
+========================================================== */
+
+.principal-signature{
+
+    margin-top:35px;
+
+}
+
+.principal-signature h4{
+
+    color:#071330;
+
+    font-size:1.3rem;
+
+    font-weight:700;
+
+    margin-bottom:6px;
+
+}
+
+.principal-signature span{
+
+    color:#64748B;
+
+    line-height:1.8;
+
+}
